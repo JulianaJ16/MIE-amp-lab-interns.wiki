@@ -1,7 +1,10 @@
 # project tracker # 
+
 **_February 28th 2024_**
 learning how to type in markup and markdown to code a wiki page
+
 **_March 4th 2024_**
 continuing to learn markup and mark down to edit wikis, checking in with projects to see where they are, working on project management vocab.
+
 **_March 5th 2024_** 
 
