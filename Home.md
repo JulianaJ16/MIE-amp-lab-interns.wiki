@@ -18,4 +18,5 @@ learning the new computer set up and figuring out how to use the Mac minis since
 **_March 12th 2024_** T
 team building, updating wikis, and catching up with where the others are on their projects.
 
-**_March 13th 2024_** W
+**_March 13th 2024_** W 
+trying to connect to a raspberry pi using DLNA to learn how to connect to the TVs. 
