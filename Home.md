@@ -20,4 +20,4 @@ learning the new computer set up and figuring out how to use the Mac minis since
 team building, updating wikis, and catching up with where the others are on their projects.
 
 **_March 13th 2024_** W 
-trying to connect to a raspberry pi using DLNA to learn how to connect to the TVs. setting up the Mac minis now that we have users and can save and download things. redownloading VSC and python to Mac minis. dealing with difficulties connecting to raspberry pi using DLNA through IP address.
+trying to connect to a raspberry pi using DLNA to learn how to connect to the TVs. setting up the Mac minis now that we have users and can save and download things. redownloading VSC and python to Mac minis. dealing with difficulties connecting to raspberry pi using DLNA through IP address. starting the API in python.
