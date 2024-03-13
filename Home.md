@@ -14,7 +14,7 @@ absent.
 
 
 **_March 11th 2024_** M
-learning the new computer set up and figuring out how to use the Mac minis since we can't save or download anything on them. setting up the Mac mimics with new users and redownloading any files that were lost. setting up VSC and python on Mac minis. 
+learning the new computer set up and figuring out how to use the Mac minis since we can't save or download anything on them. 
 
 **_March 12th 2024_** T
 team building, updating wikis, and catching up with where the others are on their projects.
