@@ -21,3 +21,6 @@ team building, updating wikis, and catching up with where the others are on thei
 
 **_March 13th 2024_** W 
 trying to connect to a raspberry pi using DLNA to learn how to connect to the TVs. setting up the Mac minis now that we have users and can save and download things. redownloading VSC and python to Mac minis. dealing with difficulties connecting to raspberry pi using DLNA through IP address. starting the API in python.
+
+**_March 19th 2024_** 
+we had trouble logging into the Mac minis because we lost the passwords. once we were able to log in they worked on trying to connect DLNA .
