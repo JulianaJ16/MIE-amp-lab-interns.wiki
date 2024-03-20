@@ -26,5 +26,5 @@ trying to connect to a raspberry pi using DLNA to learn how to connect to the TV
 we had trouble logging into the Mac minis because we lost the passwords. once we were able to log in they worked on trying to connect DLNA .
 
 **_March 20th 2024_** W
-trying to use PDFGPT to read PDFs and continue trying to learn how to use AI to summarize PDFs. remember to talk to Drew about getting separate Mac logins from the PM group. make sure to share 
+trying to use PDFGPT to read PDFs and continue trying to learn how to use AI to summarize PDFs. remember to talk to Drew about getting separate Mac logins from the PM group. making sure Doug is added to everyones repositories. closing any old issues that were already solved.
 
