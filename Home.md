@@ -41,4 +41,4 @@ trying to use PDFGPT to read PDFs and continue trying to learn how to use AI to 
 
 -the core of project management triple constraint between time, cost, quality, and scope 
 
--the 8 key steps
+-the 8 key steps of project management:
