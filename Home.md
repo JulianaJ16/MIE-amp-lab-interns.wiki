@@ -28,3 +28,5 @@ we had trouble logging into the Mac minis because we lost the passwords. once we
 **_March 20th 2024_** W
 trying to use PDFGPT to read PDFs and continue trying to learn how to use AI to summarize PDFs. remember to talk to Drew about getting separate Mac logins from the PM group. making sure Doug is added to everyones repositories. closing any old issues that were already solved.
 
+**_March 25th 2024_**
+[Project management 101 video](https://www.youtube.com/watch?v=0zF06TOKKOE)
