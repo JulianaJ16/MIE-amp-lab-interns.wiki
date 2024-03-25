@@ -30,3 +30,4 @@ trying to use PDFGPT to read PDFs and continue trying to learn how to use AI to 
 
 **_March 25th 2024_**
 [Project management 101 video](https://www.youtube.com/watch?v=0zF06TOKKOE)
+ learned some of the basics or project management: -predictive vs. adaptive project management -what SCRUM, KANBAN, and DAD are -the lifecycle of a project (definition, planning, delivery, closure) -the core of project management triple constraint between time, cost, quality, and scope -the 8 key steps
