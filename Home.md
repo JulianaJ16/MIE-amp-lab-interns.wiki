@@ -36,9 +36,9 @@ made a YouTube playlist of videos on project management to watch in the future.
 
 **learned some of the basics or project management**:
 
--predictive vs. adaptive project management 
+-predictive vs. adaptive project management predictive involves preplanning the whole project at once, adaptive is more of a step by step approach
 
--what SCRUM, KANBAN, and DAD are 
+-SCRUM, KANBAN, and DAD are popular PM techniques 
 
 -the lifecycle of a project (definition, planning, delivery, closure) 
 
