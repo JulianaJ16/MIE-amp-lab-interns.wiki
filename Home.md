@@ -28,7 +28,7 @@ we had trouble logging into the Mac minis because we lost the passwords. once we
 **_March 20th 2024_** W
 trying to use PDFGPT to read PDFs and continue trying to learn how to use AI to summarize PDFs. remember to talk to Drew about getting separate Mac logins from the PM group. making sure Doug is added to everyones repositories. closing any old issues that were already solved.
 
-**_March 25th 2024_**
+**_March 25th-26th 2024_**MT
 
 made a YouTube playlist of videos on project management to watch in the future.
 
@@ -45,3 +45,7 @@ made a YouTube playlist of videos on project management to watch in the future.
 -the core of project management triple constraint between time, cost, quality, and scope 
 
 -the 8 key steps of project management:
+
+
+**_March 27th 2024_** W
+sat in on SCRUM meeting to learn other forms of project management and how scrum works.
