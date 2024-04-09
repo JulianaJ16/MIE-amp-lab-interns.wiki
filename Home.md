@@ -49,3 +49,6 @@ made a YouTube playlist of videos on project management to watch in the future.
 
 **_March 27th 2024_** W
 sat in on SCRUM meeting to learn other forms of project management and how scrum works.
+
+**_April 9th 2024_** 
+ 
