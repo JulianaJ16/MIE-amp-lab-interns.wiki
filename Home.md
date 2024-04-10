@@ -51,4 +51,11 @@ made a YouTube playlist of videos on project management to watch in the future.
 sat in on SCRUM meeting to learn other forms of project management and how scrum works.
 
 **_April 9th 2024_** 
- 
+
+[YouTube video](https://www.youtube.com/watch?v=bLZ9MNwV2vE) 
+
+-waterfall/ traditional/predictive- focuses on making a plan at the beginning and just following the plan as its laid out. traditional schedule, plan drives the project forward. generally used when requirements are well known like building a house. steps include: gather requirements, design, develop/ build, test/ validate, and deploy. used for one big outcome. 
+
+-Agile- more collaborative with customers, it is best used when not all requirements are known. coordination with the customer drives the plan forward. used a lot in software development. steps include: sprint and increment which repeat as many times as needed. a sprint is a certain amount of time given to work on part of a project which will be delivered incrementally.
+
+-Hybrid-
