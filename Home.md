@@ -59,3 +59,13 @@ sat in on SCRUM meeting to learn other forms of project management and how scrum
 -Agile- more collaborative with customers, it is best used when not all requirements are known. coordination with the customer drives the plan forward. used a lot in software development. steps include: sprint and increment which repeat as many times as needed. a sprint is a certain amount of time given to work on part of a project which will be delivered incrementally. uses a backlog to gather as many requirements as possible and prioritizing the must haves and what needs to be completed first in order for other tasks to be done, then the should haves, maybes, and won't haves. then pulling the high priority tasks into a sprint backlog. sprints are generally 2 weeks long but can range from 1-4 weeks. within one project its best to agree on how long a sprint will take so they all stay the same length. when the sprint is over it is shown to the customer to make sure everything is right and then you move on to the next sprint.
 
 -Hybrid- uses parts of agile and waterfall for specific needs, more customized to what each business needs. the project might switch approaches during different phases of the plan or use a combination of both types at once. an example of its use is during a project that both hardware and software are being developed.
+
+**_April 10th 2024_**
+
+[YouTube video](https://www.youtube.com/watch?v=yMNMb1JNqIs)
+
+-emotional intelligence- self awareness to your own internal feelings and knowing how those feelings are effecting external situations. it is also about picking up on other peoples emotional cues especially when they don't correlate with their verbal cues. realizing what people are felling vs. projecting.
+
+-critical analysis- it is important to check all of the data used on projects especially checking data on others projects which use AI which is not 100% accurate and some people do not check their work. AI uses an open source on internet data and not specifically within an organization so it is not clean data.
+
+-creative problem solving- 
