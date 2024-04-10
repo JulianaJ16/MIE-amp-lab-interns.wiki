@@ -64,8 +64,12 @@ sat in on SCRUM meeting to learn other forms of project management and how scrum
 
 [YouTube video](https://www.youtube.com/watch?v=yMNMb1JNqIs)
 
+**5 skills important for project management** 
+
 -emotional intelligence- self awareness to your own internal feelings and knowing how those feelings are effecting external situations. it is also about picking up on other peoples emotional cues especially when they don't correlate with their verbal cues. realizing what people are felling vs. projecting.
 
 -critical analysis- it is important to check all of the data used on projects especially checking data on others projects which use AI which is not 100% accurate and some people do not check their work. AI uses an open source on internet data and not specifically within an organization so it is not clean data.
 
--creative problem solving- 
+-creative problem solving- problems are always going to pop up and it is important to be able to solve these problems quickly and efficiently in a creative manner. using software or putting more money towards the problem does not solve the root cause of the problem and could cause it to happen again. creative brainstorming solutions are the best way to solve problems and move things forward. team brainstorming can help build off of each others ideas.
+
+-strategic execution- ensuring you have a solid plan
