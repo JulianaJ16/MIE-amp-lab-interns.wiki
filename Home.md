@@ -73,3 +73,8 @@ sat in on SCRUM meeting to learn other forms of project management and how scrum
 -creative problem solving- problems are always going to pop up and it is important to be able to solve these problems quickly and efficiently in a creative manner. using software or putting more money towards the problem does not solve the root cause of the problem and could cause it to happen again. creative brainstorming solutions are the best way to solve problems and move things forward. team brainstorming can help build off of each others ideas.
 
 -strategic execution- ensuring you have a solid plan and a strong baseline so you know what you're doing moving forward.
+
+-team motivation- no progress will happen unless the team is motivated. work on connecting and helping boost creativity. make sure everyone is involved in decisions and takes accountability for their tasks.
+
+**_April 15th 2024_** 
+
