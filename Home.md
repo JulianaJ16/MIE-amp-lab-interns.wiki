@@ -94,3 +94,20 @@ sat in on SCRUM meeting to learn other forms of project management and how scrum
 
 [YouTube video](https://www.youtube.com/watch?v=sLgdRO5IS9U)
 
+**sub phases**
+
+-initiation- getting business case together, feasibility study, getting ideas together, early project budget, type of skills needed, and return on investment. 
+
+-planning- schedule, resource plan, better budget and cash flow, reviewing skills need and starting to build team. 
+
+-execution- risk management, issues management, change control management, communications management, additional planning management, integration management. where most of the projects activities happen PMs focus more on controlling the things above.
+
+-closing- packaging deliverables, canceling subcontracts with vendors, getting acceptance on deliverables, 
+
+**phases**
+
+-design- specification and design documentation (initiation), architecture and systems (planning), putting all ideas and concepts together into a design document, functional specification or detailed design spec (execution), delivering on time and monitoring and inspecting progress as its being developed (controlling), getting acceptance of design, functional spec, and buy in or the technical people and project team that can execute it. 
+
+-implementation- bringing project team together having a kickoff meeting (initiation), going through itemized task list, getting them to buy in, taking accountability and putting in effort (planning), team is doing the work PM monitoring progress and adjusting accordingly (execution and controlling), deliverables are achieved, acceptance testing has occurred, packaging and handing over project to operations (closing), additional phase change management might be needed. 
+ 
+
