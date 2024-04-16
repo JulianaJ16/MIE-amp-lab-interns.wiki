@@ -78,3 +78,19 @@ sat in on SCRUM meeting to learn other forms of project management and how scrum
 
 **_April 15th 2024_** 
 
+[YouTube video](https://www.youtube.com/watch?v=00rzg3y6hJc)
+
+-project life cycle- initiating, planning, executing and controlling, closing
+
+-initiating inputs: business opportunity, knowing the why of the project, outputs: project charter identifying scope, tasks, timeline, and budget. 
+
+-planning inputs: project charter and lessons learned from past projects, outputs: project plan, sub plans, deliverables diagram, communications plan, risks and issues, change management, procurement, cost, and schedules.
+
+-executing and controlling inputs: project charter and project plan, outputs: performance reports, issue and risk logs, change logs, project progress, deliverables.
+
+-closing inputs: performance reports, project progress, project logs, deliverables, outputs: products acceptance, final/ actual reports, project documents, lessons learned.
+
+**_ April 16th 2024_**
+
+[YouTube video](https://www.youtube.com/watch?v=sLgdRO5IS9U)
+
