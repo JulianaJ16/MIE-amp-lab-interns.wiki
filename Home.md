@@ -109,5 +109,17 @@ sat in on SCRUM meeting to learn other forms of project management and how scrum
 -design- specification and design documentation (initiation), architecture and systems (planning), putting all ideas and concepts together into a design document, functional specification or detailed design spec (execution), delivering on time and monitoring and inspecting progress as its being developed (controlling), getting acceptance of design, functional spec, and buy in or the technical people and project team that can execute it. 
 
 -implementation- bringing project team together having a kickoff meeting (initiation), going through itemized task list, getting them to buy in, taking accountability and putting in effort (planning), team is doing the work PM monitoring progress and adjusting accordingly (execution and controlling), deliverables are achieved, acceptance testing has occurred, packaging and handing over project to operations (closing), additional phase change management might be needed. 
- 
+
+**_April 17th 2024_** 
+creating a list of YouTube videos to watch in the future for research. 
+
+[10 terms PMs use-28](https://youtu.be/0KLJfR9eDGU?si=ftCHITt9d8BqcQW-)
+
+[SRUM in 20](https://youtu.be/SWDhGSZNF9M?si=10PwL2jUdPokxUpa)
+
+[how to write a project plan](https://youtu.be/Lt9_4vzPdlo?si=3CvFeEDu8MGhKHIk)
+
+[top 10 PM tips 11](https://youtu.be/pVYlOUxReII?si=Hc4paev09n-ERxU9)
+
+
 
