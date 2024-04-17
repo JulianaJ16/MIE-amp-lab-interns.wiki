@@ -90,7 +90,7 @@ sat in on SCRUM meeting to learn other forms of project management and how scrum
 
 -closing inputs: performance reports, project progress, project logs, deliverables, outputs: products acceptance, final/ actual reports, project documents, lessons learned.
 
-**_ April 16th 2024_**
+**_April 16th 2024_**
 
 [YouTube video](https://www.youtube.com/watch?v=sLgdRO5IS9U)
 
