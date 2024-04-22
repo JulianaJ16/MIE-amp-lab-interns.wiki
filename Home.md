@@ -123,5 +123,9 @@ creating a list of YouTube videos to watch in the future for research.
 
 **_April 22 2024_**
 
+how to write a project plan video
+
+project goals and deliverables, scope statement, team confirmation, project assumptions snd risks, project timing, project costs, kick off meeting, project tasks, 
+
 
 
