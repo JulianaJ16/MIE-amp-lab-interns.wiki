@@ -128,4 +128,10 @@ how to write a project plan video
 project goals and deliverables, scope statement, team confirmation, project assumptions snd risks, project timing, project costs, kick off meeting, project tasks, 
 
 
+**_May 6th- 2024_**
+
+watching YouTube videos and playing around with smart sheet to see how it works so I can set up the AM groups' projects in it. used chatgpt to write a tutorial on how to use smart sheet to help me with the set up 
+
+videos: [video 1](https://www.youtube.com/watch?v=wakW40iXfKQ) , [video 2](https://www.youtube.com/watch?v=tS2TyxncGSg) ,
+
 
