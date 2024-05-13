@@ -121,17 +121,78 @@ creating a list of YouTube videos to watch in the future for research.
 
 [top 10 PM tips 11](https://youtu.be/pVYlOUxReII?si=Hc4paev09n-ERxU9)
 
-**_April 22 2024_**
+**_April 22nd 2024_**
 
 how to write a project plan video
 
 project goals and deliverables, scope statement, team confirmation, project assumptions snd risks, project timing, project costs, kick off meeting, project tasks, 
 
 
-**_May 6th-7th 2024_**
+**_May 6th-8th 2024_**
 
 watching YouTube videos and playing around with smart sheet to see how it works so I can set up the AM groups' projects in it. used chatgpt to write a tutorial on how to use smart sheet to help me with the set up 
 
 videos: [video 1](https://www.youtube.com/watch?v=wakW40iXfKQ) , [video 2](https://www.youtube.com/watch?v=tS2TyxncGSg) ,
+
+**_May 13th 2024_**
+Step 2: Design Phase (3 weeks)
+
+UI/UX Design (7 days)
+
+Design app interface based on wireframes.
+Create mockups and prototypes for feedback.
+Refine designs based on user testing.
+Brand Identity and Visual Assets (5 days)
+
+Develop app logo and branding elements.
+Design icons, illustrations, and other visual assets.
+Accessibility and Localization (5 days)
+
+Ensure app design meets accessibility standards.
+Plan for localization by considering different languages and cultures.
+Step 3: Development Phase (10 weeks)
+
+Frontend Development (7 weeks)
+
+Set up project environment and version control.
+Develop UI components and layouts.
+Implement navigation and user interactions.
+Backend Development (6 weeks)
+
+Design database schema and APIs.
+Develop server-side logic and authentication.
+Integrate with third-party services if needed.
+Testing and Quality Assurance (4 weeks)
+
+Conduct unit tests for code components.
+Perform integration testing for system functionality.
+Carry out usability testing with real users.
+Step 4: Deployment Phase (2 weeks)
+
+Beta Testing and Feedback (1 week)
+
+Release beta version to a selected group of users.
+Gather feedback and bug reports.
+Iterate based on user input.
+Final Polishing (5 days)
+
+Address any remaining bugs and issues.
+Optimize app performance and security.
+Prepare for official launch.
+Launch (2 days)
+
+Publish app to relevant app stores (e.g., Apple App Store, Google Play Store).
+Execute marketing and promotional activities.
+Step 5: Post-Launch Phase (Ongoing)
+
+Monitoring and Maintenance
+
+Monitor app performance and user feedback.
+Release updates and patches as needed.
+Address user inquiries and support requests.
+Growth and Iteration
+
+Analyze app usage data and user behavior.
+                        
 
 
